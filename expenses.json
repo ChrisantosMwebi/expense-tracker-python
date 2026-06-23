@@ -1,0 +1,26 @@
+[
+    {
+        "description": "Uber ride",
+        "amount": 300.0,
+        "category": "transport",
+        "date": "2025-01-09"
+    },
+    {
+        "description": "dinner",
+        "amount": 700.0,
+        "category": "food",
+        "date": "2025-01-10"
+    },
+    {
+        "description": "ube",
+        "amount": 23.0,
+        "category": "we",
+        "date": "2024-01-01"
+    },
+    {
+        "description": "fghj",
+        "amount": 23.0,
+        "category": "fghj",
+        "date": "2023-01-01"
+    }
+]
